@@ -1,0 +1,10 @@
+[
+    {
+        "emp_id": "E001",
+        "name": "John Doe",
+        "email": "john@example.com",
+        "department": "IT",
+        "designation": "Developer",
+        "joining_date": "2024-01-15"
+    }
+]
